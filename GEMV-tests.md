@@ -10,7 +10,7 @@
 | case 7 | x | x | F | x | x | - | - |
 
 ```
-(x) pass
+x pass
 F fail
 - not tested yet
 ```
