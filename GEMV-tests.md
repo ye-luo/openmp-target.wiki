@@ -14,3 +14,4 @@ x pass
 F fail
 - not tested yet
 ```
+AOMP fails case 4 and 7, [bug report](https://github.com/ROCm-Developer-Tools/aomp/issues/16)
