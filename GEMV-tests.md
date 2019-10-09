@@ -1,6 +1,6 @@
 | Compiler | Clang 9 | AOMP 0.6-5 | AOMP 0.6-5 | XL 16.1.1-3 | Cray 9.0 | GCC 9.1 | GCC |
 |---|---|---|---|---|---|---|---|
-| device | NV | AMD | NV | NV | NV | AMD | NV |
+| device | NV | AMD | NV | NV | NV | NV | AMD |
 | case 1 | x | x | x | x | x | x | - |
 | case 2 | x | x | x | x | x | x | - |
 | case 3 | x | x | x | x | x | x | - |
