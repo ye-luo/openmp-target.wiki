@@ -1,7 +1,7 @@
 ### GCC
 ```
 cmake -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran \
-      -DCMAKE_CXX_FLAGS="-fopenmp" -DCMAKE_Fortran_FLAGS="-fopenmp" \
+      -DCMAKE_CXX_FLAGS="-fopenmp -foffload=\"-lm -latomic\"" -DCMAKE_Fortran_FLAGS="-fopenmp -foffload=\"-lm -latomic\"" \
       ..
 ```
 ### AMD AOMP
