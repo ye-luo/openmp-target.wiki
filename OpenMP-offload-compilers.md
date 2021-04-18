@@ -1,0 +1,27 @@
+### GCC
+```
+cmake -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran \
+      -DCMAKE_CXX_FLAGS="-fopenmp" -DCMAKE_Fortran_FLAGS="-fopenmp" \
+      ..
+```
+### AMD AOMP
+```
+cmake -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_Fortran_COMPILER=flang \
+      -DCMAKE_CXX_FLAGS="-fopenmp -fopenmp-targets=amdgcn-amd-amdhsa -Xopenmp-target=amdgcn-amd-amdhsa -march=gfx906" \
+      -DCMAKE_Fortran_FLAGS="-fopenmp -fopenmp-targets=amdgcn-amd-amdhsa -Xopenmp-target=amdgcn-amd-amdhsa -march=gfx906" \
+      ..
+```
+
+### NVIDIA HPC SDK (PGI)
+```
+cmake -DCMAKE_CXX_COMPILER=nvc++ -DCMAKE_Fortran_COMPILER=nvfortran \
+      -DCMAKE_CXX_FLAGS="-mp=gpu -gpu=cc70" -DCMAKE_Fortran_FLAGS="-mp=gpu -gpu=cc70"
+      ..
+```
+
+### IBM XL
+```
+cmake -DCMAKE_CXX_COMPILER=xlc++_r -DCMAKE_Fortran_COMPILER=xlf2003_r \
+      -DCMAKE_CXX_FLAGS="-std=c++11 -qsmp=omp -qoffload" -DCMAKE_Fortran_FLAGS="-qsmp=omp -qoffload" \
+      ..
+```
