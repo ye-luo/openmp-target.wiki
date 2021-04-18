@@ -25,3 +25,10 @@ cmake -DCMAKE_CXX_COMPILER=xlc++_r -DCMAKE_Fortran_COMPILER=xlf2003_r \
       -DCMAKE_CXX_FLAGS="-std=c++11 -qsmp=omp -qoffload" -DCMAKE_Fortran_FLAGS="-qsmp=omp -qoffload" \
       ..
 ```
+
+### LLVM Clang
+```
+cmake -DCMAKE_CXX_COMPILER=clang++ -DENABLE_Fortran=OFF \
+      -DCMAKE_CXX_FLAGS="-fopenmp -fopenmp-targets=nvptx64 -Xopenmp-target=nvptx64 -march=sm_70" \
+      ..
+```
