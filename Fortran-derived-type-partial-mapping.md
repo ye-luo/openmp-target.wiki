@@ -87,10 +87,16 @@ array_ptr => abc%array
 | AOMP flang ROCm 4.0  | Syntax Error | Syntax Error | Syntax Error | Syntax Error |
 | Gfortran 11dev  | Compile error | Compile error | wrong sum | wrong sum |
 | XL 16.1.1  | pass | pass | pass | pass |
+| Cray 11.0.2 | wrong sum | compiler error | wrong sum | wrong sum |
 
-GNU error message:
+GNU compile error message:
 ```
    61 | !$omp target teams distribute parallel do map(always, from:abc%array)
       |                                                           1
 Error: List item ‘abc’ with allocatable components is not permitted in map clause at (1)
+```
+
+Cray compile error message:
+```
+Variable subobjects are not allowed as arguments for this clause or directive.
 ```
