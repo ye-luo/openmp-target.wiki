@@ -80,4 +80,16 @@ array_ptr => abc%array
 4. reproducer `allocatable_array_device_ptr_isptr.f90` is basically `allocatable_array_device_isptr.f90` but using Pointer in map like 3
 
 ## Results from different compilers
+| Compiler      | 1 | 2 | 3 | 4 |
+| ----------- | ----------- | ----------- | ----------- | ----------- |
+| ifx 2021.2.0 | pass |  wrong sum | pass       | pass       |
+| nvfotran 21.3   | SegFault | SegFault | pass       | pass       |
+| AOMP flang ROCm 4.0  | Syntax Error | Syntax Error | Syntax Error | Syntax Error |
+| Gfortran 11dev  | Compile error | wrong sum | Compile error | wrong sum |
 
+GNU error message:
+```
+   61 | !$omp target teams distribute parallel do map(always, from:abc%array)
+      |                                                           1
+Error: List item ‘abc’ with allocatable components is not permitted in map clause at (1)
+```
