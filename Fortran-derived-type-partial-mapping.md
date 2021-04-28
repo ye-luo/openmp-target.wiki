@@ -24,7 +24,7 @@ A derived type is defined as
       deallocate(this%array)
     end subroutine
 ```
-Q1: is `map(alloc/delete: this%array)` treated as structure mapping in the OpenMP spec?
+Q1: is `map(alloc/delete: this%array)` treated as structure mapping in the OpenMP spec? I mean both this the derived type object and its array are both mapped.
 
 all the four reproducers differ at the offload region.
 
