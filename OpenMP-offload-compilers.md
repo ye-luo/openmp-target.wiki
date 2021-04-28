@@ -38,3 +38,8 @@ cmake -DCMAKE_CXX_COMPILER=clang++ -DENABLE_Fortran=OFF \
 module load craype-accel-nvidia60
 cmake -DCMAKE_CXX_COMPILER=CC -DCMAKE_Fortran_COMPILER=ftn -DCMAKE_CXX_FLAGS=-fopenmp -DCMAKE_Fortran_FLAGS=-fopenmp ..
 ```
+
+### Intel Clang
+```
+cmake -DCMAKE_CXX_COMPILER=icpx -DCMAKE_Fortran_COMPILER=ifx -DCMAKE_CXX_FLAGS="-fiopenmp -fopenmp-targets=spir64" -DCMAKE_Fortran_FLAGS="-fiopenmp -fopenmp-targets=spir64" ..
+```
