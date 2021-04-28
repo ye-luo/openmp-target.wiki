@@ -86,6 +86,7 @@ array_ptr => abc%array
 | nvfotran 21.3   | SegFault | SegFault | pass       | pass       |
 | AOMP flang ROCm 4.0  | Syntax Error | Syntax Error | Syntax Error | Syntax Error |
 | Gfortran 11dev  | Compile error | Compile error | wrong sum | wrong sum |
+| XL 16.1.1  | pass | pass | pass | pass |
 
 GNU error message:
 ```
