@@ -32,3 +32,9 @@ cmake -DCMAKE_CXX_COMPILER=clang++ -DENABLE_Fortran=OFF \
       -DCMAKE_CXX_FLAGS="-fopenmp -fopenmp-targets=nvptx64 -Xopenmp-target=nvptx64 -march=sm_70" \
       ..
 ```
+
+### Cray CCE
+```
+module load craype-accel-nvidia60
+cmake -DCMAKE_CXX_COMPILER=CC -DCMAKE_Fortran_COMPILER=ftn -DCMAKE_CXX_FLAGS=-fopenmp -DCMAKE_Fortran_FLAGS=-fopenmp ..
+```
