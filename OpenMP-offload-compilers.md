@@ -28,8 +28,13 @@ cmake -DCMAKE_CXX_COMPILER=xlc++_r -DCMAKE_Fortran_COMPILER=xlf2003_r \
 
 ### LLVM Clang
 ```
+# NVIDIA GPU
 cmake -DCMAKE_CXX_COMPILER=clang++ -DENABLE_Fortran=OFF \
       -DCMAKE_CXX_FLAGS="-fopenmp -fopenmp-targets=nvptx64 -Xopenmp-target=nvptx64 -march=sm_70" \
+      ..
+# AMD GPU
+cmake -DCMAKE_CXX_COMPILER=clang++ -DENABLE_Fortran=OFF \
+      -DCMAKE_CXX_FLAGS="-fopenmp -fopenmp-targets=amdgcn-amd-amdhsa -Xopenmp-target=amdgcn-amd-amdhsa -march=gfx906" \
       ..
 ```
 
