@@ -34,7 +34,7 @@ cmake -DCMAKE_CXX_COMPILER=clang++ -DENABLE_Fortran=OFF \
       ..
 # AMD GPU
 cmake -DCMAKE_CXX_COMPILER=clang++ -DENABLE_Fortran=OFF \
-      -DCMAKE_CXX_FLAGS="-fopenmp -fopenmp-targets=amdgcn-amd-amdhsa -Xopenmp-target=amdgcn-amd-amdhsa -march=gfx906" \
+      -DCMAKE_CXX_FLAGS="-fopenmp -fopenmp-targets=amdgcn-amd-amdhsa -Xopenmp-target=amdgcn-amd-amdhsa -march=gfx906 -lm" \
       ..
 ```
 
