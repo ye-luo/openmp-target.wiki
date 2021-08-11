@@ -1,3 +1,8 @@
+## Testing
+Testing is done via CTest, `ctest --output-on-failure`
+LD_LIBRARY_PATH may needs to be taken care of if not set in the environment for dependent libraries.
+
+## build Recipes
 ### GCC
 ```
 cmake -DCMAKE_CXX_COMPILER=g++ -DCMAKE_Fortran_COMPILER=gfortran \
